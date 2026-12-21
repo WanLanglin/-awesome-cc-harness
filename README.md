@@ -42,6 +42,7 @@
 - **796 个 telemetry 事件** × 双路管道 — Datadog 拿脱敏数据，1P API 拿完整数据写入 **BigQuery 特权列**
 - **SWE-bench 嵌入每个 telemetry 事件** — eval 数据和用户数据走**同一条管道、同一个 BigQuery**
 - **开发者注释直接写着 "training data"** — `messages.ts:245` + `sessionStorage.ts:4388`
+- **[ReMynd](https://remyndai.com)** — macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ```mermaid
 flowchart TD
